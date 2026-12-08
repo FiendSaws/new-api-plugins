@@ -1056,6 +1056,71 @@
       ]
     },
     {
+      "key": "bf16",
+      "name": "bf16.ai",
+      "icon": "text:BF",
+      "iconFile": {
+        "path": "plugins/tasks/bf16/icon.svg",
+        "sha256": "ff0132f5f9174070e381977eb0baa9400e2c3453bff4a516cd6a2ac01afc5ce9"
+      },
+      "website": "https://bf16.ai",
+      "description": {
+        "en": "1M-context open-weight models via OpenAI \u0026 Anthropic APIs with ZDR",
+        "zh": "1M 上下文开源权重模型，原生兼容 OpenAI 与 Anthropic 接口"
+      },
+      "routes": [],
+      "usageSchema": null,
+      "usageExamples": null,
+      "usageProfiles": null,
+      "models": [
+        "bf16/auto",
+        "bf16/auto:fast",
+        "bf16/auto:coding",
+        "bf16/auto:reasoning",
+        "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw",
+        "deepseek/deepseek-v4.1-flash-uncensored",
+        "deepseek/deepseek-v4.1-flash-uncensored-fast",
+        "moonshotai/kimi-k3.1-pro-uncensored",
+        "qwen/qwen4-35b-a3b-uncensored",
+        "zai-org/glm-5.3-flash-uncensored",
+        "zai-org/glm-5.3-uncensored"
+      ],
+      "task": false,
+      "provider": true,
+      "transform": false,
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "plugins/tasks/bf16/1.0.0/plugin.js",
+          "sha256": "315034c1dde5cd9155fe00a432569e80dd9d356cf23da7be3aa12393350e95a6",
+          "minApiVersion": 1,
+          "kind": "task",
+          "baseUrl": "https://api.bf16.ai",
+          "readme": {
+            "path": "plugins/tasks/bf16/README.md",
+            "sha256": "1b56323c2f13b57ac50c341629bdef94de344243bccdef9a79cf4bc4db207e5a",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/bf16/README.zh-CN.md",
+                "sha256": "273daceb6614bcee4e01e2a60be8bd91794701fbf4d9c5e144187d6358f50dc2"
+              }
+            }
+          },
+          "changelog": {
+            "path": "plugins/tasks/bf16/1.0.0/CHANGELOG.md",
+            "sha256": "15e0026a040520b465403162dc744d24c70f242272636e6702b9ec7c9de8c8fa",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/bf16/1.0.0/CHANGELOG.zh-CN.md",
+                "sha256": "9c81d9ce2eb4fce019b8104992724f99c2baebfdd7b3cc385d83d23f07f002e0"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
       "key": "content-moderation",
       "name": "Content moderation",
       "iconFile": {
